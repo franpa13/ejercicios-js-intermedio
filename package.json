@@ -1,0 +1,9 @@
+{
+  "name": "ejercicios-js-intermedio",
+  "version": "1.0.0",
+  "description": "10 ejercicios de JavaScript nivel intermedio con tests",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
