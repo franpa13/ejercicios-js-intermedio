@@ -5,11 +5,19 @@
   Devolvé un array **solo con los nombres** de los productos disponibles que cuesten igual o menos que el precio máximo.
   Practicás: `filter` y `map`.
 
-  Probalo con: npm test -- tests/07-filtrar-menu.test.js
+  Para ejecutarlo: node ejercicios/07-filtrar-menu.js
 */
 
 function filtrarMenu(menu, precioMaximo) {
   // Tu código acá
 }
 
-module.exports = { filtrarMenu };
+// ---- Pruebas: compará lo que se muestra con el resultado esperado ----
+const menu = [
+  { nombre: "Latte", precio: 2200, disponible: true },
+  { nombre: "Americano", precio: 1500, disponible: true },
+  { nombre: "Cheesecake", precio: 3500, disponible: true },
+  { nombre: "Brownie", precio: 1800, disponible: false },
+];
+console.log(filtrarMenu(menu, 2500)); // Esperado: [ 'Latte', 'Americano' ]
+console.log(filtrarMenu(menu, 100)); // Esperado: []

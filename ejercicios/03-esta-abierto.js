@@ -6,11 +6,14 @@
   A las 8 ya está abierto; a las 20 ya cerró.
   Practicás: comparaciones y `&&`.
 
-  Probalo con: npm test -- tests/03-esta-abierto.test.js
+  Para ejecutarlo: node ejercicios/03-esta-abierto.js
 */
 
 function estaAbierto(hora) {
   // Tu código acá
 }
 
-module.exports = { estaAbierto };
+// ---- Pruebas: compará lo que se muestra con el resultado esperado ----
+console.log(estaAbierto(10)); // Esperado: true
+console.log(estaAbierto(8)); // Esperado: true
+console.log(estaAbierto(20)); // Esperado: false

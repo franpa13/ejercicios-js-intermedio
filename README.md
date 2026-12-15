@@ -1,26 +1,20 @@
 # Ejercicios de JavaScript — de básico a intermedio
 
-10 ejercicios para practicar JavaScript con ejemplos de una cafetería: los primeros 6 son básicos y los últimos 4, intermedios. Hacelos en orden. Cada ejercicio tiene tests que te dicen si tu solución funciona.
+10 ejercicios para practicar JavaScript con ejemplos de una cafetería: los primeros 6 son básicos y los últimos 4, intermedios. Hacelos en orden.
 
 ## Cómo trabajar
 
 1. Abrí un archivo de la carpeta `ejercicios/`. Arriba tiene el enunciado.
 2. Escribí tu solución donde dice `// Tu código acá`.
-3. Probalo en la terminal:
+3. Ejecutalo en la terminal:
 
 ```bash
-npm test -- tests/01-precio-con-iva.test.js
+node ejercicios/01-precio-con-iva.js
 ```
 
-Si ves `✔` está bien. Si ves `✖`, leé el mensaje: te dice qué esperaba y qué recibió.
+4. Al final de cada archivo hay pruebas con `console.log`. Compará lo que aparece en la terminal con el comentario `// Esperado:`. Si coincide, está bien.
 
-Para correr todos los tests juntos:
-
-```bash
-npm test
-```
-
-No hace falta instalar nada: solo Node 18 o superior (`node -v` para ver tu versión).
+Solo necesitás tener Node instalado (`node -v` para ver tu versión).
 
 ## Ejercicios
 

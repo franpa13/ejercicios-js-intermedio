@@ -7,11 +7,13 @@
   - Si no está disponible: `"Latte está agotado"`
   Practicás: objetos, acceder a propiedades y template strings.
 
-  Probalo con: npm test -- tests/06-describir-producto.test.js
+  Para ejecutarlo: node ejercicios/06-describir-producto.js
 */
 
 function describirProducto(producto) {
   // Tu código acá
 }
 
-module.exports = { describirProducto };
+// ---- Pruebas: compará lo que se muestra con el resultado esperado ----
+console.log(describirProducto({ nombre: "Latte", precio: 2200, disponible: true })); // Esperado: Latte cuesta $2200
+console.log(describirProducto({ nombre: "Brownie", precio: 1800, disponible: false })); // Esperado: Brownie está agotado

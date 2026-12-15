@@ -5,11 +5,13 @@
   Ejemplo: `1000` → `1210`.
   Practicás: operadores matemáticos y `return`.
 
-  Probalo con: npm test -- tests/01-precio-con-iva.test.js
+  Para ejecutarlo: node ejercicios/01-precio-con-iva.js
 */
 
 function precioConIva(precio) {
   // Tu código acá
 }
 
-module.exports = { precioConIva };
+// ---- Pruebas: compará lo que se muestra con el resultado esperado ----
+console.log(precioConIva(1000)); // Esperado: 1210
+console.log(precioConIva(2500)); // Esperado: 3025

@@ -5,11 +5,13 @@
   Devolvé la suma de todas las ventas.
   Practicás: recorrer un array con un bucle `for` o `for...of` y acumular un total.
 
-  Probalo con: npm test -- tests/04-total-de-ventas.test.js
+  Para ejecutarlo: node ejercicios/04-total-de-ventas.js
 */
 
 function totalVentas(ventas) {
   // Tu código acá
 }
 
-module.exports = { totalVentas };
+// ---- Pruebas: compará lo que se muestra con el resultado esperado ----
+console.log(totalVentas([1500, 2200, 800])); // Esperado: 4500
+console.log(totalVentas([])); // Esperado: 0
