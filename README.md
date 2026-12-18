@@ -16,6 +16,10 @@ node ejercicios/01-precio-con-iva.js
 
 Solo necesitás tener Node instalado (`node -v` para ver tu versión).
 
+## Teoría
+
+- `teoria/estructuras-de-control.js`: condicionales, `&&`, `||`, `!`, `switch` y bucles explicados desde cero. Ejecutalo con `node teoria/estructuras-de-control.js`.
+
 ## Ejercicios
 
 | # | Ejercicio | Nivel | Practicás |
