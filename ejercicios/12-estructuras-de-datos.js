@@ -1,5 +1,5 @@
 /*
-  Ejercicio 11 — Estructuras de datos en la cafetería (Clase 2)
+  Ejercicio 12 — Estructuras de datos en la cafetería (Clase 2)
 
   Repasás todas las estructuras de datos de JavaScript en 8 partes:
   A. Arrays            E. Set
@@ -8,7 +8,7 @@
   D. Objetos anidados  H. JSON
 
   Completá cada función donde dice "// Tu código acá".
-  Para ejecutarlo: node ejercicios/11-estructuras-de-datos.js
+  Para ejecutarlo: node ejercicios/12-estructuras-de-datos.js
   Compará lo que aparece en la terminal con cada "// Esperado:".
   (Node puede mostrar los objetos largos en varias líneas: lo que importa son los valores.)
 */

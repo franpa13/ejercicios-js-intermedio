@@ -1,6 +1,6 @@
 # Ejercicios de JavaScript — de básico a intermedio
 
-11 ejercicios para practicar JavaScript con ejemplos de una cafetería: del 01 al 06 son básicos, del 07 al 10 intermedios, y el 11 repasa todas las estructuras de datos. Hacelos en orden.
+12 ejercicios para practicar JavaScript con ejemplos de una cafetería: del 01 al 06 son básicos, del 07 al 10 intermedios, el 11 repasa las estructuras de control y el 12, las estructuras de datos. Hacelos en orden.
 
 ## Cómo trabajar
 
@@ -30,7 +30,8 @@ Solo necesitás tener Node instalado (`node -v` para ver tu versión).
 | 08 | Total del pedido | Intermedio | `reduce` |
 | 09 | Clientes únicos | Intermedio | `Set` |
 | 10 | Actualizar un producto | Intermedio | spread en objetos |
-| 11 | Estructuras de datos | Clase 2 | arrays, objetos, Set, Map, pila, cola y JSON |
+| 11 | Estructuras de control | Clase 2 | `if/else`, `else if`, `&&`, `||`, `for`, `while` |
+| 12 | Estructuras de datos | Clase 2 | arrays, objetos, Set, Map, pila, cola y JSON |
 
 ## Reglas
 
