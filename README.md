@@ -35,6 +35,7 @@ Solo necesitás tener Node instalado (`node -v` para ver tu versión).
 | 09 | Clientes únicos | Intermedio | `Set` |
 | 10 | Actualizar un producto | Intermedio | spread en objetos |
 | 11 | Estructuras de control | Clase 2 | `if/else`, `else if`, `&&`, `||`, `for`, `while` |
+| 11b | Práctica en vivo | Clase 2 | 10 ejercicios cortos de condicionales y bucles |
 | 12 | Estructuras de datos | Clase 2 | arrays, objetos, Set, Map, pila, cola y JSON |
 
 ## Reglas
